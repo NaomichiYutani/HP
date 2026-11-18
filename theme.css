@@ -197,6 +197,12 @@ section.hero h2::before {
   margin-bottom: 0.15rem;
 }
 
+.hero-details .contact-pref {
+  font-size: 0.8em;
+  font-weight: 600;
+  color: var(--accent);
+}
+
 /* ---------- News ---------- */
 .grid-container {
   gap: 2.5rem;
